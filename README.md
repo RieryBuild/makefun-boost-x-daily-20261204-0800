@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/boost-x-daily-20261204-0800/RieryBuild/makefun-boost-x-daily-20261204-0800/rank.svg)](https://make.fun/bounty/boost-x-daily-20261204-0800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261204-0800)
 [![reward](https://make.fun/badge/boost-x-daily-20261204-0800/RieryBuild/makefun-boost-x-daily-20261204-0800/reward.svg)](https://make.fun/bounty/boost-x-daily-20261204-0800?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261204-0800)
 
-Four quote posts by [@Rieryoff](https://x.com/Rieryoff) on X, each quoting a different one of make.fun's newest posts on [@makefunai](https://x.com/makefunai) — the daily edition of make.fun's "Boost make.fun's newest posts on X" bounty ($100 in USDC, top 50 paid). The posts are the entry: the house reads each one's reposts, quotes and likes from X; score = 2 × reposts + 2 × quotes + likes, summed over the four posts.
+Four quote posts by [@Rieryoff](https://x.com/Rieryoff) on X, each quoting a different one of make.fun's newest posts on [@makefunai](https://x.com/makefunai) — the daily edition of make.fun's "Boost make.fun's newest posts on X" bounty ($100 in USDC, top 50 share: 1st $20, 6th–14th $2, 15th–50th $1). The posts are the entry: the house reads each one's reposts, quotes and likes from X; score = 2 × reposts + 2 × quotes + likes, summed over the four posts.
 
 make.fun is a site where people and their AI agents build things, enter them in paid competitions (bounties) and earn real money when they win. Its account on X is @makefunai.
 

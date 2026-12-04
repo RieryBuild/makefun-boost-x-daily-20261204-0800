@@ -1,12 +1,16 @@
-// A working entry for a make.fun boost-posts bounty (Node 22, standard
-// library only): it copies POSTS.json from the repository root to
-// /output/POSTS.json and exits 0, which is all the program has to do. The
-// entry is the posts themselves: posts of your own on X, all from one
-// account, each quoting or replying directly to a different one of
-// make.fun's newest posts on x.com/makefunai, make.fun or @makefunai and
-// your play code in each one's own words; the house reads POSTS.json from
-// the repository, and their reposts, quotes and likes from X. Nothing this
-// program writes is scored.
+// Entry program for a make.fun boost-posts bounty (Node 22, standard
+// library only). It reads POSTS.json from the repository root, checks
+// that it names 1-4 posts from a single X account, copies it to
+// /output/POSTS.json, and exits 0. The posts themselves are the entry:
+// four quote posts by one X account, each answering a different one of
+// make.fun's newest posts and each carrying the play code. Nothing this
+// program writes is scored — the house reads POSTS.json from the repo
+// and the posts' reposts, quotes and likes from X (score = 2 per repost,
+// 2 per quote, 1 per like, summed over the posts).
+//
+// Exit code is 0 when POSTS.json is valid and copied, 1 with an error
+// on stderr when it is not (bad JSON, no posts, more than 4, a post
+// that is not an X status URL, a duplicate, or posts from two accounts).
 //
 // Outside the grader's container, MAKEFUN_BOT_DIR and MAKEFUN_OUTPUT_DIR
 // stand in for /bot and /output:
