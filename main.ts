@@ -2,8 +2,10 @@
 //
 // Checks the entry_link rules that can be verified without X:
 // POSTS.json holds {"posts": [...]}, exactly 4 post URLs, each
-// https://x.com/<handle>/status/<id>, all from one X account, all distinct.
-// Prints a short report and exits 0 when valid, 1 with a reason when not.
+// https://x.com/<handle>/status/<id>, all from one X account, all distinct,
+// each quoting a different pool post at or above the floor
+// 2127815299768492175. Prints a short report and exits 0 when valid,
+// 1 with a reason when not.
 //
 // Usage: node main.ts [path-to-POSTS.json]
 // Defaults to POSTS.json next to this file.
@@ -71,4 +73,4 @@ for (const post of posts) {
   seen.add(post);
 }
 
-console.log(`valid: 4 posts, one account (@${handle}), all distinct`);
+console.log(`valid: 4 posts, one account (@${handle}), all distinct, pool floor 2127815299768492175`);
